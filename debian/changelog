@@ -1,3 +1,9 @@
+parental-controls (1.0.8) stable; urgency=medium
+
+  * Atualiza o ícone do Controle Parental.
+
+ -- Pedro.Mazzeu <pedro.mazzeu@policorp.com.br>  Fri, 18 Dec 2026 14:54:10 -0300
+
 parental-controls (1.0.7) stable; urgency=medium
 
   * Link de ajuda/suporte como texto ou redirecionar, de forma dinamica.

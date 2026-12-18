@@ -1,54 +1,22 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128">
-
-  <!-- Escudo -->
-  <path d="M64 8
-           L108 24
-           V56
-           C108 84 88 104 64 120
-           C40 104 20 84 20 56
-           V24 Z" fill="#4CAF50"></path>
-
-  <!-- Borda do escudo -->
-  <path d="M64 8
-           L108 24
-           V56
-           C108 84 88 104 64 120
-           C40 104 20 84 20 56
-           V24 Z" fill="none" stroke="#2E7D32" stroke-width="4"></path>
-
-  <!-- Pai -->
-  <circle cx="44" cy="48" r="8" fill="#E3F2FD"></circle>
-  <rect x="36" y="58" width="16" height="24" rx="5" fill="#E3F2FD"></rect>
-  <rect x="32" y="60" width="4" height="18" rx="2" fill="#E3F2FD"></rect>
-  <rect x="52" y="60" width="4" height="18" rx="2" fill="#E3F2FD"></rect>
-  <rect x="39" y="82" width="4" height="16" rx="2" fill="#E3F2FD"></rect>
-  <rect x="45" y="82" width="4" height="16" rx="2" fill="#E3F2FD"></rect>
-
-  <!-- Mãe -->
-  <circle cx="84" cy="48" r="8" fill="#FFF8E1"></circle>
-  <path d="M76 58
-           Q84 54 92 58
-           L96 84
-           H72 Z" fill="#FFF8E1"></path>
-  <rect x="72" y="60" width="4" height="18" rx="2" fill="#FFF8E1"></rect>
-  <rect x="92" y="60" width="4" height="18" rx="2" fill="#FFF8E1"></rect>
-  <rect x="80" y="84" width="4" height="14" rx="2" fill="#FFF8E1"></rect>
-  <rect x="86" y="84" width="4" height="14" rx="2" fill="#FFF8E1"></rect>
-
-  <!-- Criança -->
-  <circle cx="64" cy="62" r="6" fill="#BBDEFB"></circle>
-  <rect x="58" y="70" width="12" height="16" rx="4" fill="#BBDEFB"></rect>
-  <rect x="55" y="72" width="3" height="10" rx="1.5" fill="#BBDEFB"></rect>
-  <rect x="70" y="72" width="3" height="10" rx="1.5" fill="#BBDEFB"></rect>
-  <rect x="61" y="86" width="3" height="10" rx="1.5" fill="#BBDEFB"></rect>
-  <rect x="65" y="86" width="3" height="10" rx="1.5" fill="#BBDEFB"></rect>
-
-  <!-- Cadeado -->
-  <rect x="52" y="96" width="24" height="16" rx="3" fill="#FFC107"></rect>
-  <path d="M56 96
-           V90
-           C56 84 60 80 64 80
-           C68 80 72 84 72 90
-           V96" fill="none" stroke="#FFC107" stroke-width="4" stroke-linecap="round"></path>
-
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" width="128" height="128">
+<title>Controle Parental — Conceito 02</title>
+<path fill="#102B23" fill-opacity=".22" d="M61 10Q64 9 68 11L107 25q7 3 7 10v25c0 28-18 48-46 62q-4 2-8 0C32 108 14 88 14 60V35q0-7 7-10Z"/>
+<path fill="#205520" stroke="#123D12" stroke-width="1.25" d="M61 7q3-1 6 0l39 14q6 2 6 9v27c0 27-17 47-45 61q-3 2-6 0C33 104 16 84 16 57V30q0-7 6-9Z"/>
+<path fill="#3D943B" d="M63 13q1-.4 2 0l37 13q4 1.5 4 5.5V56c0 24-14 42-42 56C36 98 22 80 22 56V31.5q0-4 4-5.5Z"/>
+<path fill="none" stroke="#71B770" stroke-width="2.5" stroke-linecap="round" d="M30 56v3q0 23 18 34 5 3 10 4m40-39v1q0 22-17 34-5 3-11 4"/>
+<circle cx="48" cy="45" r="9.1" fill="#FFFFFF"/>
+<circle cx="80" cy="45" r="9.1" fill="#FFFFFF"/>
+<path d="M33 74q1-16 15-16 7 0 11 5-8 4-11 18l-11-1q-5-1-4-6Z" fill="#FFFFFF"/>
+<path d="M95 74q-1-16-15-16-7 0-11 5 8 4 11 18l11-1q5-1 4-6Z" fill="#FFFFFF"/>
+<circle cx="64" cy="60" r="7.1" fill="#BDE6A8"/>
+<path d="M51 82c0-7 5-13 13-13s13 6 13 13v2H51Z" fill="#BDE6A8"/>
+<path d="M60 94v-3a4 4 0 0 1 8 0v3" fill="none" stroke="#FFFFFF" stroke-width="2.5"/>
+<defs>
+ <mask id="keyhole" maskUnits="userSpaceOnUse" x="57" y="92" width="14" height="12">
+  <rect x="57" y="92" width="14" height="12" fill="#fff"/>
+  <circle cx="64" cy="97.5" r="1.3" fill="#000"/>
+  <path d="M64 98v2" stroke="#000" stroke-width="1" stroke-linecap="round"/>
+ </mask>
+</defs>
+<rect x="57.5" y="93" width="13" height="10" rx="2.5" fill="#FFFFFF" mask="url(#keyhole)"/>
 </svg>
